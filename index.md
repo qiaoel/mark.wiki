@@ -2,6 +2,5 @@
 
 [Notify和Metaq](http://www.atatech.org/articles/36160)
 
-[lvs介绍](http://www.atatech.org/articles/5615)
+[lvs介绍](http://www.atatech.org/articles/5615) [lvs介绍](http://www.atatech.org/articles/15279)
 
-[lvs介绍](http://www.atatech.org/articles/15279)
